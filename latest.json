@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "date": "2026-11-20T04:30:25.2610765+00:00",
-  "url": "https://github.com/Lumen-Ash/Gnomon-releases/releases/download/v1.0.0/Gnomon_Setup_1.0.0.exe",
-  "size": 55619210,
-  "sha256": "1996933134c1bb6498627951e4de1e971f5452c827e7c4f3f68d66858e710a4b",
+  "version": "1.1.0",
+  "date": "2026-12-10T03:04:22.0134881+00:00",
+  "url": "https://github.com/Lumen-Ash/Gnomon-releases/releases/download/v1.1.0/Gnomon_Setup_1.1.0.exe",
+  "size": 56289978,
+  "sha256": "96178724d496c34373918d3229d0869dcca096f05cce3cd7e46f26180d9655fb",
   "notes": {
-    "es": "Primera versión estable de Gnomon: conversor de medidas y calculadora de obra para arquitectura e ingeniería civil, con conversión escrita, pies-pulgadas, escala de planos, comandos de obra, medidas con unidades, proyectos con presupuesto y PDF, y tablas de referencia.\nIncluye modo compacto, bandeja, atajo global, copia de seguridad de tus datos (Ajustes › Copia de seguridad) y actualizaciones en línea verificadas.",
-    "en": "First stable release of Gnomon: a measurement converter and job-site calculator for architecture and civil engineering, with typed conversions, feet-inches, plan scales, job-site commands, measures with units, projects with budget and PDF reports, and reference tables.\nIt includes compact mode, tray icon, global shortcut, backup of your data (Settings › Backup) and verified online updates."
+    "es": "Llega Steel Framing: cómputo de materiales de muros, entrepisos, cubiertas y escaleras, naves y hangares con perfiles AISC (la base la importas tú) y acero laminado, con compra por largos comerciales y presupuesto vinculado que avisa cuando un elemento cambia.\nNuevo Gnomon Pro, de pago único y sin suscripción, con prueba gratis de 14 días y claves de licencia: lo que ya creaste se puede ver siempre. Convertir, la calculadora, Pendiente, Referencia y el historial siguen siendo gratis.",
+    "en": "Introducing Steel Framing: material takeoff for walls, floors, roofs and stairs, metal buildings and hangars with AISC shapes (you import the database) and rolled steel, with purchase by stock lengths and a linked budget that warns you when an element changes.\nNew Gnomon Pro, a one-time payment with no subscription, with a 14-day free trial and license keys: what you already created can always be viewed. Convert, the calculator, Slope, Reference and history stay free."
   }
 }
