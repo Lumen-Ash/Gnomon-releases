@@ -34,4 +34,5 @@ Gnomon comprueba `latest.json` de este repositorio (como mucho una vez cada 24 h
 | Versión / Version | Fecha / Date | SHA-256 |
 |---|---|---|
 | [1.0.0](https://github.com/Lumen-Ash/Gnomon-releases/releases/tag/v1.0.0) | 2026-11-20 | `1996933134c1bb6498627951e4de1e971f5452c827e7c4f3f68d66858e710a4b` |
+| [1.1.0](https://github.com/Lumen-Ash/Gnomon-releases/releases/tag/v1.1.0) | 2026-12-10 | `96178724d496c34373918d3229d0869dcca096f05cce3cd7e46f26180d9655fb` |
 <!-- SHA256-ROWS -->
