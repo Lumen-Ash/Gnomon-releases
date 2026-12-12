@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-10T03:04:22.0134881+00:00",
-  "url": "https://github.com/Lumen-Ash/Gnomon-releases/releases/download/v1.1.0/Gnomon_Setup_1.1.0.exe",
-  "size": 56289978,
-  "sha256": "96178724d496c34373918d3229d0869dcca096f05cce3cd7e46f26180d9655fb",
+  "version": "1.1.1",
+  "date": "2026-12-12T00:49:56.0208267+00:00",
+  "url": "https://github.com/Lumen-Ash/Gnomon-releases/releases/download/v1.1.1/Gnomon_Setup_1.1.1.exe",
+  "size": 56313710,
+  "sha256": "ca4362a7c0f63e65ad0ebca0b5d53566f7e368038aca18e80444b32dcae3ff75",
   "notes": {
-    "es": "Llega Steel Framing: cómputo de materiales de muros, entrepisos, cubiertas y escaleras, naves y hangares con perfiles AISC (la base la importas tú) y acero laminado, con compra por largos comerciales y presupuesto vinculado que avisa cuando un elemento cambia.\nNuevo Gnomon Pro, de pago único y sin suscripción, con prueba gratis de 14 días y claves de licencia: lo que ya creaste se puede ver siempre. Convertir, la calculadora, Pendiente, Referencia y el historial siguen siendo gratis.",
-    "en": "Introducing Steel Framing: material takeoff for walls, floors, roofs and stairs, metal buildings and hangars with AISC shapes (you import the database) and rolled steel, with purchase by stock lengths and a linked budget that warns you when an element changes.\nNew Gnomon Pro, a one-time payment with no subscription, with a 14-day free trial and license keys: what you already created can always be viewed. Convert, the calculator, Slope, Reference and history stay free."
+    "es": "Arreglo: la versión de Microsoft Store conserva la licencia y la tabla AISC al migrar desde la versión de GitHub.",
+    "en": "Fix: the Microsoft Store version keeps the license and the AISC table when migrating from the GitHub version."
   }
 }
